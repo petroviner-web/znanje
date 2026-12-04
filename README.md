@@ -56,7 +56,3 @@ Za pravog AI tutora: postavite `worker.js` na Cloudflare Workers (uputstvo je na
 - Novi predmeti (matematika, fizika) i jezici nacionalnih manjina
 
 ## Tim T19
-
-- [Ime]: Data & AI
-- [Ime]: Cybersecurity
-- [Ime]: Frontend i UX
